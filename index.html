@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shuknatha Zainab — ICST University Park IT undergraduate specializing in networking, cybersecurity, and IoT." />
+  <title>Shuknatha Zainab | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="preloader" id="preloader">
+    <div class="preloader-mark">Shuknatha Zainab</div>
+    <div class="preloader-line"><i></i></div>
+    <p>Loading portfolio</p>
+  </div>
+
+  <div class="noise"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <nav class="topbar" id="topbar">
+    <a href="#hero" class="logo">Shuknatha Zainab</a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-button" id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-moon" id="themeIcon"></i>
+      </button>
+      <button class="menu-button" id="menuButton" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <aside class="mobile-menu" id="mobileMenu">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </aside>
+
+  <main>
+
+    <section class="hero scene" id="hero">
+      <canvas id="particleCanvas" aria-hidden="true"></canvas>
+      <div class="hero-grid"></div>
+      <div class="orb orb-one"></div>
+      <div class="orb orb-two"></div>
+
+      <div class="hero-content">
+        <div class="availability"><i></i> Open to internship opportunities</div>
+        <p class="eyebrow">HELLO, I AM</p>
+        <h1>Shuknatha<br><span>Zainab</span></h1>
+        <p class="hero-description">Aspiring IT professional pursuing a Higher Diploma in Information Technology at ICST University Park, with hands-on experience in Cisco networking, routing and switching, cybersecurity, software engineering, and IoT systems.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects"><span>Explore My Work</span><svg viewBox="0 0 24 24"><path d="m8 5 7 7-7 7"/></svg></a>
+          <a class="button ghost" href="T.S. Zainab CV Resume (2).pdf" target="_blank"><span>View CV</span><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 20h14"/></svg></a>
+          <a class="button ghost" href="https://github.com/Zainab0511" target="_blank"><span>GitHub</span><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></a>
+          <a class="button ghost" href="https://www.linkedin.com/in/shuknatha-zainab" target="_blank"><span>LinkedIn</span><svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></a>
+        </div>
+        <div class="hero-visual">
+          <div class="profile-frame">
+            <img src="profile.jpg" alt="Shuknatha Zainab">
+          </div>
+        </div>
+        <div class="hero-stats">
+          <article><strong data-counter="17">0</strong><span>Certifications</span></article>
+          <article><strong data-counter="4">0</strong><span>Projects</span></article>
+          <article><strong data-counter="4">0</strong><span>Leadership Roles</span></article>
+        </div>
+      </div>
+
+      <a class="scroll-hint" href="#about"><span>Scroll to explore</span><i></i></a>
+    </section>
+
+    <section class="section about scene" id="about">
+      <div class="section-head">
+        <div><span class="section-number">01 / ABOUT</span><h2>Networking with purpose,<br><em>learning through building.</em></h2></div>
+        <p>Turning ideas into practical network solutions, secure systems, and real-world IoT demonstrations.</p>
+      </div>
+      <div class="about-layout">
+        <div class="about-copy">
+          <p class="lead">I am currently pursuing a <strong>Higher Diploma in Information Technology at ICST University Park</strong>, with hands-on academic and project experience in Cisco networking, routing and switching, cybersecurity, software engineering, and IoT systems.</p>
+          <p>Skilled in VLAN configuration, inter-VLAN routing, DHCP services, IP addressing, subnetting, Linux, and AI/ML concepts. I follow a project-driven approach: understand the problem, design the solution, build a working prototype, test it, and document the process. I hold industry-recognized Cisco and IoT certifications and am seeking an internship opportunity to enhance my technical expertise and contribute to secure, reliable IT solutions.</p>
+          <div class="about-actions"><a href="#contact">Let's work together <span>&rarr;</span></a><a href="T.S. Zainab CV Resume (2).pdf" target="_blank">Download CV <span>&darr;</span></a></div>
+        </div>
+        <div class="principles">
+          <article><span>01</span><div><h3>Design</h3><p>Plan network architectures and system designs that solve real problems.</p></div></article>
+          <article><span>02</span><div><h3>Build</h3><p>Implement configurations, automate systems, and develop cross-platform apps.</p></div></article>
+          <article><span>03</span><div><h3>Secure</h3><p>Apply cybersecurity principles to protect networks and data.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills scene" id="skills">
+      <div class="section-head">
+        <div><span class="section-number">02 / CAPABILITIES</span><h2>Skills that connect<br><em>code, systems &amp; people.</em></h2></div>
+        <p>A practical foundation across networking, cybersecurity, development, and IoT.</p>
+      </div>
+      <div class="skills-layout">
+        <div class="skill-wheel">
+          <div class="radar">
+            <span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span>
+            <span class="axis a1"></span><span class="axis a2"></span><span class="axis a3"></span>
+            <div class="radar-shape"></div><div class="radar-core">Shuknatha</div>
+            <b class="radar-label l1">NET</b><b class="radar-label l2">SEC</b><b class="radar-label l3">IOT</b><b class="radar-label l4">DEV</b><b class="radar-label l5">MOB</b><b class="radar-label l6">DOC</b>
+          </div>
+        </div>
+        <div class="skill-list">
+          <article class="skill-item" data-progress="90"><header><h3>Networking &amp; Routing</h3><span>Cisco IOS · VLANs · Inter-VLAN Routing · DHCP · Subnetting</span><b>90%</b></header><div class="skill-track"><i></i></div></article>
+          <article class="skill-item" data-progress="85"><header><h3>Network Security &amp; Cybersecurity</h3><span>ACLs · Port Security · Firewalls · Endpoint Security · SSH</span><b>85%</b></header><div class="skill-track"><i></i></div></article>
+          <article class="skill-item" data-progress="80"><header><h3>Programming &amp; Web</h3><span>Python · JavaScript · HTML/CSS · React.js · Bootstrap · REST APIs</span><b>80%</b></header><div class="skill-track"><i></i></div></article>
+          <article class="skill-item" data-progress="75"><header><h3>IoT &amp; Mobile Development</h3><span>Arduino · IoT Sensors · Flutter · Dart · Smart Systems</span><b>75%</b></header><div class="skill-track"><i></i></div></article>
+          <article class="skill-item" data-progress="80"><header><h3>Tools &amp; Platforms</h3><span>Cisco Packet Tracer · Linux · Git/GitHub · MySQL · PhpMyAdmin</span><b>80%</b></header><div class="skill-track"><i></i></div></article>
+        </div>
+      </div>
+      <div class="tool-marquee" aria-label="Tools and technologies">
+        <div class="marquee-track">
+          <span>Cisco Packet Tracer</span><span>Python</span><span>Flutter</span><span>Firebase</span><span>Arduino</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>MySQL</span><span>Git</span><span>React.js</span><span>Bootstrap</span>
+          <span>Cisco Packet Tracer</span><span>Python</span><span>Flutter</span><span>Firebase</span><span>Arduino</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>MySQL</span><span>Git</span><span>React.js</span><span>Bootstrap</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects scene" id="projects">
+      <div class="section-head">
+        <div><span class="section-number">03 / SELECTED WORK</span><h2>Projects designed to<br><em>solve real problems.</em></h2></div>
+        <p>Each project demonstrates planning, implementation, testing and documentation.</p>
+      </div>
+
+      <div class="project-list">
+        <article class="project-card">
+          <div class="project-body"><span class="project-index">01 / IoT</span><h3>Smart Agriculture IoT System</h3><p>Designed a smart farming environment in Cisco Packet Tracer with four automated subsystems: water-level irrigation, humidity-controlled ventilation, motion-triggered security, and weather-responsive windows. Engineered cross-VLAN communication between IoT sensors, actuators, and monitoring stations across a multi-switch topology.</p><div class="project-tags"><span>Cisco Packet Tracer</span><span>IoT Sensors</span><span>Multi-VLAN</span></div><a class="project-link" href="https://github.com/Zainab0511/smart-agriculture" target="_blank"><i class="fab fa-github"></i> View on GitHub</a></div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-body"><span class="project-index">02 / IoT + AUTOMATION</span><h3>Smart Data Monitoring System</h3><p>Built an IoT automation system using the Sense-Decide-Act cycle with 11 condition-action rules for access control, fire safety, climate regulation, and security monitoring. Integrated RFID-based access control, real-time sensor data processing, and centralized IoT server management.</p><div class="project-tags"><span>RFID</span><span>Sensors</span><span>IoT Server</span></div><a class="project-link" href="https://github.com/Zainab0511/smart-data-monitoring-system" target="_blank"><i class="fab fa-github"></i> View on GitHub</a></div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-body"><span class="project-index">03 / SOFTWARE</span><h3>ICST Facilities Management System</h3><p>Developed a backend for university facility management using Firebase for real-time data sync, authentication, and push notifications. Architected role-based access control (RBAC) with secure API endpoints for issue tracking, work orders, space booking, and asset management.</p><div class="project-tags"><span>Firebase</span><span>Python</span><span>RBAC</span></div><a class="project-link" href="https://github.com/Zainab0511/ICST-FMS" target="_blank"><i class="fab fa-github"></i> View on GitHub</a></div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-body"><span class="project-index">04 / WEB</span><h3>Coco Lane Cafe Website</h3><p>Built a complete, responsive cafe website with HTML5, CSS3, and vanilla JavaScript. Includes menu browsing with filters and search, product details, cart and checkout flow, customer accounts, order history, and an admin dashboard with WhatsApp order hand-off using LocalStorage.</p><div class="project-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div><a class="project-link" href="https://github.com/Zainab0511/coco-lane-cafe" target="_blank"><i class="fab fa-github"></i> View on GitHub</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section journey scene" id="experience">
+      <div class="section-head">
+        <div><span class="section-number">04 / JOURNEY</span><h2>Experience, leadership<br><em>&amp; continuous growth.</em></h2></div>
+        <p>My background combines technology education, leadership roles and project-based learning.</p>
+      </div>
+      <div class="timeline-list">
+        <article class="timeline-item"><div class="timeline-year">JUN 2025 &mdash; PRESENT</div><div><span>LEADERSHIP</span><h3>Secretary</h3><h4>ELEC Club &mdash; ICST University Park</h4><p>Leading administrative operations and coordinating club activities.</p></div></article>
+        <article class="timeline-item"><div class="timeline-year">MAR 2025 &mdash; PRESENT</div><div><span>LEADERSHIP</span><h3>Assistant Secretary</h3><h4>Student's Academic Affairs Forum (SAAF) &mdash; ICST</h4><p>Supporting academic affairs coordination and student engagement initiatives.</p></div></article>
+        <article class="timeline-item"><div class="timeline-year">OCT 2025 &mdash; DEC 2025</div><div><span>VOLUNTEERING</span><h3>Documentation Team Volunteer</h3><h4>GEW Project &mdash; ICST University Park</h4><p>Prepared and maintained project reports and records. Recorded 53.9 hours of community service.</p></div></article>
+        <article class="timeline-item"><div class="timeline-year">FEB 2025 &mdash; AUG 2025</div><div><span>REPRESENTATIVE</span><h3>Student Representative</h3><h4>ICST University Park</h4><p>Connected students with university staff and shared student feedback.</p></div></article>
+      </div>
+      <div class="cert-row"><span>Cisco: Endpoint Security</span><span>Cisco: Network Defense</span><span>Cisco: CCNA Intro to Networks</span><span>CCNA: Enterprise Networking &amp; Security</span><span>Cisco: Networking Basics</span><span>Simplilearn: Azure Fundamentals</span><span>Nvidia: Intro to Networking</span></div>
+    </section>
+
+    <section class="section education scene" id="education">
+      <div class="section-head">
+        <div><span class="section-number">05 / EDUCATION</span><h2>Academic foundation<br><em>&amp; certifications.</em></h2></div>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-column">
+          <h3 class="edu-subtitle"><i class="fas fa-graduation-cap"></i> Education</h3>
+          <div class="edu-card"><div class="edu-card-header"><h4>Higher Diploma in Information Technology</h4><span class="edu-badge current">Current</span></div><div class="edu-card-body"><img src="logos/icst-logo.png" alt="ICST Logo" class="edu-logo" /><div><p class="edu-school">ICST University Park</p><p class="edu-detail">Specializing in Networking and Emerging Technologies</p></div></div></div>
+          <div class="edu-card"><div class="edu-card-header"><h4>Certificate in Business and Information Technology (CBIT)</h4><span class="edu-badge">Completed</span></div><div class="edu-card-body"><img src="logos/icst-logo.png" alt="ICST Logo" class="edu-logo" /><div><p class="edu-school">ICST University Park</p></div></div></div>
+          <div class="edu-card"><div class="edu-card-header"><h4>Diploma in English</h4><span class="edu-badge">Completed</span></div><div class="edu-card-body"><img src="logos/su-logo.png" alt="South Eastern University Logo" class="edu-logo" /><div><p class="edu-school">South Eastern University of Sri Lanka</p><p class="edu-detail">May 2023 &ndash; Nov 2024</p></div></div></div>
+          <div class="edu-card"><div class="edu-card-header"><h4>Certificate Course in English</h4><span class="edu-badge">Completed</span></div><div class="edu-card-body"><img src="logos/sjp-logo.jpg" alt="University of Sri Jayewardenepura Logo" class="edu-logo" /><div><p class="edu-school">University of Sri Jayewardenepura</p><p class="edu-detail">Feb 2023 &ndash; Jan 2024</p></div></div></div>
+        </div>
+
+        <div class="edu-column">
+          <h3 class="edu-subtitle"><i class="fas fa-award"></i> Certifications</h3>
+          <div class="cert-list">
+            <div class="cert-item"><i class="fas fa-check-circle"></i><div><span class="cert-name">Cisco: Endpoint Security</span><span class="cert-date">Jun 2026</span></div></div>
+            <div class="cert-images cert-images-row"><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-1.jpg" alt="Cisco Endpoint Security Badge" loading="lazy" /></div><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-2.jpg" alt="Cisco Endpoint Security Completion" loading="lazy" /></div></div>
+
+            <div class="cert-item"><i class="fas fa-check-circle"></i><div><span class="cert-name">Cisco: Network Defense</span><span class="cert-date">May 2026</span></div></div>
+            <div class="cert-images cert-images-row"><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-5.jpg" alt="Cisco Network Defense Badge" loading="lazy" /></div><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-6.jpg" alt="Cisco Network Defense Completion" loading="lazy" /></div></div>
+
+            <div class="cert-item"><i class="fas fa-check-circle"></i><div><span class="cert-name">Cisco: Network Support and Security</span><span class="cert-date">Apr 2026</span></div></div>
+            <div class="cert-images cert-images-row"><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-21.jpg" alt="Cisco Network Support and Security" loading="lazy" /></div></div>
+
+            <div class="cert-item"><i class="fas fa-check-circle"></i><div><span class="cert-name">Cisco: CCNA &mdash; Introduction to Networks</span><span class="cert-date">Jan 2026</span></div></div>
+            <div class="cert-images cert-images-row"><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-3.jpg" alt="CCNA Intro to Networks Badge" loading="lazy" /></div><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-4.jpg" alt="CCNA Intro to Networks Completion" loading="lazy" /></div></div>
+
+            <div class="cert-item"><i class="fas fa-check-circle"></i><div><span class="cert-name">CCNA: Enterprise Networking, Security, and Automation</span><span class="cert-date">2026</span></div></div>
+            <div class="cert-images cert-images-row"><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-17.jpg" alt="CCNA Enterprise Networking, Security, and Automation" loading="lazy" /></div></div>
+
+            <div class="cert-item"><i class="fas fa-check-circle"></i><div><span class="cert-name">Cisco: Introduction to IoT</span><span class="cert-date">Jan 2026</span></div></div>
+            <div class="cert-images cert-images-row"><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-18.jpg" alt="Introduction to IoT" loading="lazy" /></div></div>
+
+            <div class="cert-item"><i class="fas fa-check-circle"></i><div><span class="cert-name">Cisco: Networking Basics</span><span class="cert-date">Oct 2025</span></div></div>
+            <div class="cert-images cert-images-row"><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-15.jpg" alt="Networking Basics" loading="lazy" /></div></div>
+
+            <div class="cert-item"><i class="fas fa-check-circle"></i><div><span class="cert-name">Cisco: Introduction to Cybersecurity</span><span class="cert-date">Aug 2025</span></div></div>
+            <div class="cert-images cert-images-row"><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-16.jpg" alt="Introduction to Cybersecurity" loading="lazy" /></div></div>
+
+            <div class="cert-item"><i class="fas fa-check-circle"></i><div><span class="cert-name">UniAthena: Basics of Python</span><span class="cert-date">Apr 2026</span></div></div>
+            <div class="cert-images cert-images-row"><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-9.jpg" alt="UniAthena Basics of Python" loading="lazy" /></div></div>
+
+            <div class="cert-item"><i class="fas fa-check-circle"></i><div><span class="cert-name">UniAthena: Python for Data Science &amp; ML</span><span class="cert-date">Apr 2026</span></div></div>
+            <div class="cert-images cert-images-row"><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-11.jpg" alt="UniAthena Python for Data Science and ML" loading="lazy" /></div></div>
+
+            <div class="cert-item"><i class="fas fa-check-circle"></i><div><span class="cert-name">UniAthena: Basics of ML Algorithms</span><span class="cert-date">Apr 2026</span></div></div>
+            <div class="cert-images cert-images-row"><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-22.jpg" alt="UniAthena Basics of ML Algorithms" loading="lazy" /></div></div>
+
+            <div class="cert-item"><i class="fas fa-check-circle"></i><div><span class="cert-name">Univ. of Moratuwa: Python for Beginners</span><span class="cert-date">Aug 2025</span></div></div>
+            <div class="cert-images cert-images-row"><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-14.jpg" alt="Python for Beginners" loading="lazy" /></div></div>
+
+            <div class="cert-item"><i class="fas fa-check-circle"></i><div><span class="cert-name">Alison: Fundamentals of IoT</span><span class="cert-date">Jan 2026</span></div></div>
+            <div class="cert-images cert-images-row"><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-7.jpg" alt="Alison Fundamentals of IoT" loading="lazy" /></div></div>
+
+            <div class="cert-item"><i class="fas fa-check-circle"></i><div><span class="cert-name">Nvidia: Introduction to Networking</span><span class="cert-date">2025</span></div></div>
+            <div class="cert-images cert-images-row"><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-20.jpg" alt="Nvidia Intro to Networking" loading="lazy" /></div></div>
+
+            <div class="cert-item"><i class="fas fa-check-circle"></i><div><span class="cert-name">Simplilearn: Azure Fundamentals</span><span class="cert-date">Nov 2026</span></div></div>
+            <div class="cert-images cert-images-row"><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-8.jpg" alt="Simplilearn Azure Fundamentals" loading="lazy" /></div></div>
+
+            <div class="cert-item"><i class="fas fa-check-circle"></i><div><span class="cert-name">Simplilearn: Introduction to Cloud Computing</span><span class="cert-date">Nov 2026</span></div></div>
+            <div class="cert-images cert-images-row"><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-10.jpg" alt="Simplilearn Introduction to Cloud Computing" loading="lazy" /></div></div>
+
+            <div class="cert-item"><i class="fas fa-check-circle"></i><div><span class="cert-name">Hacktitude 2025 &mdash; Certificate of Participation</span><span class="cert-date">2025</span></div></div>
+            <div class="cert-images cert-images-row"><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-13.jpg" alt="Hacktitude Participation" loading="lazy" /></div></div>
+
+            <div class="cert-item"><i class="fas fa-check-circle"></i><div><span class="cert-name">GEW 2025 &mdash; Certificate of Volunteering</span><span class="cert-date">Dec 2025</span></div></div>
+            <div class="cert-images cert-images-row"><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-19.jpg" alt="GEW Volunteering Certificate" loading="lazy" /></div></div>
+
+            <div class="cert-item"><i class="fas fa-check-circle"></i><div><span class="cert-name">Univ. of Sri Jayewardenepura: English Certificate</span><span class="cert-date">Jan 2024</span></div></div>
+            <div class="cert-images cert-images-row"><div class="cert-thumb" onclick="openLightbox(this)"><img src="certs/cert-12.jpg" alt="SJP English Certificate" loading="lazy" /></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-img" id="lightboxImg" />
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+      </div>
+
+      <div class="hackathons">
+        <h3 class="edu-subtitle"><i class="fas fa-trophy"></i> Activities &amp; Hackathons</h3>
+        <div class="hackathon-grid">
+          <div class="hackathon-card"><h4>SLIIT CODEFEST 2026 &mdash; Merit Award (Netcom)</h4><p>Received a Merit Award at SLIIT CODEFEST 2026 in the Netcom category.</p></div>
+          <div class="hackathon-card"><h4>CodeRally 7.0</h4><p>Participated in "The Art of Problem Solving &mdash; Using AI Effectively in Competitive Programming" at IIT Campus.</p></div>
+          <div class="hackathon-card"><h4>Hacktitude 2025</h4><p>Represented ICST University Park at an internal hackathon, exploring no-code/low-code platforms and rapid prototyping.</p></div>
+          <div class="hackathon-card"><h4>GEW 2025</h4><p>Volunteered as Documentation Team member. Recorded 53.9 hours of community service.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact scene" id="contact">
+      <div class="contact-glow"></div>
+      <div class="contact-copy"><span class="section-number">06 / CONTACT</span><h2>Have a project<br>or idea in mind?</h2><p>I am open to internship opportunities in networking, IT support, and cybersecurity.</p><div class="contact-buttons"><a class="button primary magnetic" href="mailto:zainabt200105@gmail.com">Send an Email <span>&#8599;</span></a><a class="button ghost magnetic" href="T.S. Zainab CV Resume (2).pdf" target="_blank">View My CV <span>&#8599;</span></a></div></div>
+      <div class="contact-panel">
+        <a href="mailto:zainabt200105@gmail.com"><small>EMAIL</small><strong>zainabt200105@gmail.com</strong><span>&#8599;</span></a>
+        <a href="https://github.com/Zainab0511" target="_blank"><small>GITHUB</small><strong>github.com/Zainab0511</strong><span>&#8599;</span></a>
+        <a href="https://www.linkedin.com/in/shuknatha-zainab" target="_blank"><small>LINKEDIN</small><strong>shuknatha-zainab</strong><span>&#8599;</span></a>
+        <div class="location"><small>LOCATION</small><strong>Colombo, Sri Lanka</strong><i class="fas fa-map-marker-alt"></i></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer><a class="logo" href="#hero">Shuknatha Zainab</a><span>All rights reserved.</span></footer>
+
+  <a href="#hero" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+
+  <script src="script.js"></script>
+</body>
+</html>

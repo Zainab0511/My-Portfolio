@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shuknatha Zainab - CV</title>
+<style>
+  @page { margin: 16px 20px; size: A4; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Times New Roman', Times, Georgia, serif;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background: #fff;
+    padding: 36px 44px;
+    max-width: 794px;
+    margin: 0 auto;
+    border: 1.5px solid #999;
+    counter-reset: page;
+  }
+  a { color: #1a1a1a; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  /* HEADER */
+  .header { margin-bottom: 12px; text-align: center; }
+  h1 { font-size: 16px; font-weight: 700; letter-spacing: 1px; color: #000; margin-bottom: 2px; }
+  .tagline { font-size: 12px; color: #333; margin-bottom: 6px; font-weight: 600; letter-spacing: 0.3px; }
+  .contact { font-size: 11px; color: #333; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 14px; }
+  .contact span { white-space: nowrap; }
+  .contact .sep { color: #aaa; }
+
+  /* DIVIDER */
+  hr { border: none; border-top: 1px solid #ccc; margin: 12px 0; }
+  hr.thick { border-top: 1.5px solid #999; margin: 14px 0; }
+
+  /* SECTIONS */
+  .section-title {
+    font-size: 14px; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 1.8px; color: #000; margin-bottom: 8px;
+    padding-bottom: 3px; border-bottom: 1.5px solid #bbb;
+  }
+  .section { margin-bottom: 6px; }
+
+  /* SUMMARY */
+  .summary { font-size: 12px; color: #222; line-height: 1.65; text-align: justify; }
+
+  /* ENTRIES */
+  .entry { margin-bottom: 10px; }
+  .entry-header { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .entry-title { font-size: 13px; font-weight: 700; color: #000; }
+  .entry-date { font-size: 11.5px; color: #555; white-space: nowrap; font-weight: 500; }
+  .entry-org { font-size: 12px; color: #333; margin-top: 1px; }
+  .entry-sub { font-size: 11.5px; color: #444; font-style: italic; }
+  .entry ul { margin-top: 4px; padding-left: 18px; }
+  .entry li { font-size: 12px; color: #222; margin-bottom: 3px; line-height: 1.55; text-align: justify; }
+  .entry li strong { color: #000; }
+
+  /* SKILLS */
+  .skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 30px; }
+  .skill-group { margin-bottom: 6px; }
+  .skill-group strong { font-size: 12px; font-weight: 700; color: #000; }
+  .skill-group span { font-size: 12px; color: #222; text-align: justify; }
+
+  /* CERTS */
+  .cert-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 28px; }
+  .cert-item { font-size: 11.5px; color: #333; padding: 2px 0; }
+  .cert-item strong { color: #000; font-weight: 600; }
+
+  /* TWO-COL */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 0 30px; }
+
+  @media print {
+    body { padding: 24px 32px; }
+    .section-title { border-bottom-color: #aaa; }
+    .page-footer { position: fixed; bottom: 0; left: 0; right: 0; text-align: center; font-size: 10px; color: #666; padding: 8px 0; }
+  }
+  .page-footer { position: fixed; bottom: 0; left: 0; right: 0; text-align: center; font-size: 10px; color: #666; padding: 8px 0; }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <h1>THAJUDEEN SHUKNATHA ZAINAB</h1>
+  <p class="tagline">Networking &amp; IT Infrastructure | Cybersecurity</p>
+  <div class="contact">
+    <span>tszainab013@gmail.com</span>
+    <span class="sep">|</span>
+    <span><a href="https://linkedin.com/in/shuknatha-zainab">linkedin.com/in/shuknatha-zainab</a></span>
+    <span class="sep">|</span>
+    <span>Colombo, Sri Lanka</span>
+  </div>
+</div>
+
+<hr class="thick">
+
+<!-- PROFESSIONAL SUMMARY -->
+<div class="section">
+  <p class="section-title">Professional Summary</p>
+  <p class="summary">IT undergraduate at ICST University Park specializing in Networking. Certified in 8 Cisco courses including CCNA, Network Defense, and Endpoint Security. Hands-on experience with VLAN configuration, inter-VLAN routing, subnetting, DHCP, VTP, and firewall configuration using Cisco Packet Tracer. Completed four networking and IoT projects including multi-VLAN topologies and Router-on-a-Stick implementations. Proficient in Python, JavaScript, and Cisco IOS. Seeking internship or entry-level role in Network Engineering, IT Support, or Cybersecurity.</p>
+</div>
+
+<hr>
+
+<!-- TECHNICAL SKILLS -->
+<div class="section">
+  <p class="section-title">Technical Skills</p>
+  <div class="skills-grid">
+    <div class="skill-group">
+      <strong>Networking &amp; Security: </strong>
+      <span>Cisco Packet Tracer, VLAN Configuration, Inter-VLAN Routing (Router-on-a-Stick), VTP, DHCP, 802.1Q Trunking, Network Defense, Endpoint Security, VPN, Firewall Configuration, Subnetting, IP Addressing</span>
+    </div>
+    <div class="skill-group">
+      <strong>Programming &amp; Development: </strong>
+      <span>Python, JavaScript, HTML/CSS, React.js, Bootstrap, REST APIs</span>
+    </div>
+    <div class="skill-group">
+      <strong>IoT &amp; Automation: </strong>
+      <span>Arduino, IoT Sensors (Temperature, Humidity, Motion, Smoke), RFID, Smart Systems Design, Actuator Control, Automation Rules, Real-time Monitoring</span>
+    </div>
+    <div class="skill-group">
+      <strong>Tools &amp; Platforms: </strong>
+      <span>Cisco IOS, MySQL, PhpMyAdmin, Git/GitHub, Microsoft Office, Linux Basics, Technical Documentation</span>
+    </div>
+  </div>
+</div>
+
+<hr>
+
+<!-- EDUCATION -->
+<div class="section">
+  <p class="section-title">Education</p>
+
+  <div class="entry">
+    <div class="entry-header">
+      <span class="entry-title">Higher Diploma in Information Technology</span>
+      <span class="entry-date">2025 &ndash; Present</span>
+    </div>
+    <p class="entry-org">ICST University Park</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <span class="entry-title">Certificate in Business and Information Technology (CBIT)</span>
+      <span class="entry-date">Completed</span>
+    </div>
+    <p class="entry-org">ICST University Park</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <span class="entry-title">Diploma in English</span>
+      <span class="entry-date">May 2023 &ndash; Nov 2024 | Completed</span>
+    </div>
+    <p class="entry-org">South Eastern University of Sri Lanka</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <span class="entry-title">Certificate Course in English</span>
+      <span class="entry-date">Feb 2023 &ndash; Jan 2024 | Completed</span>
+    </div>
+    <p class="entry-org">University of Sri Jayewardenepura</p>
+  </div>
+</div>
+
+<hr>
+
+<!-- PROJECTS -->
+<div class="section">
+  <p class="section-title">Projects</p>
+
+  <div class="entry">
+    <div class="entry-header">
+      <span class="entry-title">Smart Agriculture IoT System</span>
+    </div>
+    <ul>
+      <li>Designed and simulated a comprehensive smart farming environment in Cisco Packet Tracer with 4 automated subsystems: water level-based irrigation, humidity-controlled ventilation, motion-triggered security (webcams + sirens), and weather-responsive smart windows.</li>
+      <li>Engineered cross-VLAN communication architecture between IoT sensors, actuators, and monitoring stations across a multi-switch network topology with 1941 router and 2960 switches.</li>
+      <li><strong>Tools:</strong> Cisco Packet Tracer, Cisco 1941 Router, 2960 Switches, IoT Sensors, Multi-VLAN Architecture</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <span class="entry-title">Smart Data Monitoring System</span>
+    </div>
+    <ul>
+      <li>Developed an IoT automation system demonstrating the full Sense-Decide-Act cycle with 11 condition-action rules for access control, fire safety, climate regulation, and security monitoring.</li>
+      <li>Integrated RFID-based access control with automated alerts, real-time sensor data processing, and centralized IoT server management for multi-zone facility monitoring.</li>
+      <li><strong>Tools:</strong> Cisco Packet Tracer, RFID, Motion/Smoke/Temperature Sensors, IoT Server, Automated Rules Engine</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <span class="entry-title">ICST Facilities Management System</span>
+    </div>
+    <ul>
+      <li>Designed and implemented a backend system for university facility management with Firebase services handling real-time data synchronization, user authentication, and push notifications.</li>
+      <li>Architected role-based access control (RBAC) system with secure API endpoints for issue tracking, work order management, space booking, and asset management across multiple user roles.</li>
+      <li><strong>Tools:</strong> Python, Firebase (Auth + Realtime DB + Cloud Messaging), REST APIs, Git/GitHub</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <span class="entry-title">Inter-VLAN Routing (Router-on-a-Stick)</span>
+    </div>
+    <ul>
+      <li>Designed and implemented a multi-VLAN network topology with 4 VLANs using 802.1Q encapsulation on a Cisco 1841 router with sub-interfaces for seamless inter-VLAN communication.</li>
+      <li>Configured VTP domains, trunk links, access ports, and DHCP pools for automatic IP assignment across all VLANs with full connectivity testing.</li>
+      <li><strong>Tools:</strong> Cisco Packet Tracer, Cisco 1841 Router, 2960 Switches, 802.1Q Trunking, DHCP Configuration</li>
+    </ul>
+  </div>
+</div>
+
+<hr>
+
+<div style="page-break-before: always;"></div>
+
+<!-- EXPERIENCE & LEADERSHIP -->
+<div class="section">
+  <p class="section-title">Leadership &amp; Volunteering Experience</p>
+
+  <div class="entry">
+    <div class="entry-header">
+      <span class="entry-title">Secretary</span>
+      <span class="entry-date">Jun 2025 &ndash; Present</span>
+    </div>
+    <p class="entry-org">ELEC Club &mdash; ICST University Park</p>
+    <ul>
+      <li>Lead administrative operations and strategic planning for a 30+ member technology club, coordinating weekly meetings, workshops, and inter-university tech events.</li>
+      <li>Manage team communications, delegate tasks, and oversee event logistics including venue arrangements, speaker coordination, and promotional campaigns.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <span class="entry-title">Assistant Secretary</span>
+      <span class="entry-date">Mar 2025 &ndash; Present</span>
+    </div>
+    <p class="entry-org">Student's Academic Affairs Forum (SAAF) &mdash; ICST University Park</p>
+    <ul>
+      <li>Support academic affairs coordination by organizing student engagement initiatives, maintaining official documentation, and facilitating communication between students and faculty.</li>
+      <li>Assist in planning and executing academic workshops, peer mentoring sessions, and student feedback campaigns to improve campus learning experience.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <span class="entry-title">Student Representative</span>
+      <span class="entry-date">Feb 2025 &ndash; Aug 2025</span>
+    </div>
+    <p class="entry-org">ICST University Park</p>
+    <ul>
+      <li>Served as liaison between students and university administration, gathering and communicating student feedback on academic and administrative matters to drive policy improvements.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
+      <span class="entry-title">Documentation Team Volunteer</span>
+      <span class="entry-date">Oct 2025 &ndash; Dec 2025</span>
+    </div>
+    <p class="entry-org">Global Entrepreneurship Week (GEW) 2025 &mdash; ICST University Park</p>
+    <ul>
+      <li>Prepared, organized, and maintained project reports and records for a university-wide entrepreneurship event. Contributed 53.9 hours of community service.</li>
+    </ul>
+  </div>
+</div>
+
+<hr>
+
+<!-- CERTIFICATIONS -->
+<div class="section">
+  <p class="section-title">Professional Certifications (22 Total)</p>
+  <div class="cert-grid">
+    <div class="cert-item"><strong>Cisco:</strong> CCNA &mdash; Introduction to Networks (Jan 2026)</div>
+    <div class="cert-item"><strong>Cisco:</strong> Network Defense (May 2026)</div>
+    <div class="cert-item"><strong>Cisco:</strong> Endpoint Security (Jun 2026)</div>
+    <div class="cert-item"><strong>Cisco:</strong> Network Support &amp; Security (Apr 2026)</div>
+    <div class="cert-item"><strong>Cisco:</strong> Introduction to IoT (Jan 2026)</div>
+    <div class="cert-item"><strong>Cisco:</strong> Intro to Cybersecurity (Aug 2025)</div>
+    <div class="cert-item"><strong>Cisco:</strong> Networking Basics (Oct 2025)</div>
+    <div class="cert-item"><strong>Cisco:</strong> Intro to Networking &mdash; NVIDIA (2025)</div>
+    <div class="cert-item"><strong>UniAthena:</strong> Basics of Python (Apr 2026)</div>
+    <div class="cert-item"><strong>UniAthena:</strong> Python for Data Science &amp; ML (Apr 2026)</div>
+    <div class="cert-item"><strong>UniAthena:</strong> Basics of ML Algorithms (Apr 2026)</div>
+    <div class="cert-item"><strong>Univ. of Moratuwa:</strong> Python for Beginners (Aug 2025)</div>
+    <div class="cert-item"><strong>Alison:</strong> Fundamentals of IoT (Jan 2026)</div>
+    <div class="cert-item"><strong>SJP:</strong> Certificate Course in English (Jan 2024)</div>
+  </div>
+</div>
+
+<hr>
+
+<!-- ACTIVITIES -->
+<div class="section">
+  <p class="section-title">Hackathons &amp; Activities</p>
+  <div class="entry">
+    <ul>
+      <li><strong>Hacktitude 2025</strong> &mdash; Represented ICST University Park in an internal hackathon; explored no-code/low-code platforms and rapid prototyping under time constraints.</li>
+      <li><strong>CodeRally 7.0</strong> &mdash; Participated in "The Art of Problem Solving: Using AI Effectively in Competitive Programming" at IIT Campus.</li>
+      <li><strong>GEW 2025</strong> &mdash; Volunteered as Documentation Team member for Global Entrepreneurship Week; contributed 53.9 hours of community service.</li>
+    </ul>
+  </div>
+</div>
+
+</body>
+<script>
+  function addPageNumbers() {
+    var tag = document.createElement('style');
+    tag.innerHTML = '@page { margin: 16px 20px; size: A4; @bottom-center { content: counter(page); font-size: 10px; color: #666; } }';
+    document.head.appendChild(tag);
+  }
+  window.onbeforeprint = addPageNumbers;
+</script>
+</html>
